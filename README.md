@@ -45,6 +45,9 @@ StockEase is an inventory management application developed using the MERN stack.
 
 ![Add Product](screenshots/add%20product.png)
 
+### Login Page
+![Login Page](screenshots/login.png)
+
 ## How to Run the Project
 
 First, clone the repository:
