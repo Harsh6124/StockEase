@@ -1,59 +1,59 @@
 # StockEase – Inventory Management System
 
-StockEase is a MERN stack inventory management application built to manage products, monitor stock levels, and track inventory.
+StockEase is a simple inventory management application developed using the MERN stack. It helps users keep track of products, update product details and check available stock.
 
 ## Features
 
-- Add new products
-- View all products
+- Add products
+- View product list
 - Edit product details
 - Delete products
 - Search products by name or category
-- Monitor total products and stock units
-- Identify low-stock products
-- MongoDB database integration
-- Input validation and error handling
+- View total products and stock quantity
+- Check products with low stock
 
-## Tech Stack
+## Technologies Used
 
-- MongoDB
-- Express.js
 - React.js
 - Node.js
+- Express.js
+- MongoDB
 - CSS
 - Vite
 
-## Project Structure
+## Project Folders
 
-- `client/` – React frontend
-- `server/` – Express backend and MongoDB integration
-- `screenshots/` – Application screenshots
+- `client` – Contains the frontend code.
+- `server` – Contains the backend code.
+- `screenshots` – Contains screenshots of the application.
 
-## Screenshots
+## Application Screenshots
 
 ### Dashboard
+
 ![Dashboard](screenshots/dashboard.png)
 
 ### Add Product
+
 ![Add Product](screenshots/add%20product.png)
 
-## Run Locally
+## How to Run the Project
 
-### 1. Clone the repository
+First, clone the repository:
 
 ```bash
 git clone https://github.com/Harsh6124/StockEase.git
 cd StockEase
 ```
 
-### 2. Setup Backend
+### Backend
 
 ```bash
 cd server
 npm install
 ```
 
-Create a `.env` file inside the server folder:
+Create a `.env` file inside the server folder and add your MongoDB connection string:
 
 ```env
 PORT=5000
@@ -66,7 +66,7 @@ Start the backend:
 npm run dev
 ```
 
-### 3. Setup Frontend
+### Frontend
 
 Open another terminal:
 
@@ -76,34 +76,24 @@ npm install
 npm run dev
 ```
 
-Open the local URL shown by Vite in your browser.
+Open the local URL provided by Vite.
 
-## API Endpoints
+## API Routes
 
-| Method | Endpoint | Description |
+| Method | Route | Purpose |
 |---|---|---|
-| GET | `/api/products` | Get all products |
-| POST | `/api/products` | Add a product |
-| PUT | `/api/products/:id` | Update a product |
-| DELETE | `/api/products/:id` | Delete a product |
+| GET | `/api/products` | Display products |
+| POST | `/api/products` | Add product |
+| PUT | `/api/products/:id` | Edit product |
+| DELETE | `/api/products/:id` | Delete product |
 
 ## Testing
 
-The following operations were tested:
+I tested adding, editing, deleting and searching products. I also checked the dashboard values, invalid price and quantity inputs, and whether product data remains after refreshing the page.
 
-- Adding products
-- Viewing products
-- Editing product details
-- Deleting products
-- Searching products
-- Checking dashboard statistics
-- Checking invalid price and quantity inputs
-- Checking data persistence after refreshing the page
+## Future Scope
 
-## Future Improvements
-
-- User authentication
-- Stock in/out tracking
-- Advanced filtering
-- Export inventory reports
-- Application deployment
+- Login system
+- Stock in and stock out
+- More search and filter options
+- Export product details
