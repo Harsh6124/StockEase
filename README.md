@@ -1,16 +1,21 @@
 # StockEase – Inventory Management System
 
-StockEase is a simple inventory management application developed using the MERN stack. It helps users keep track of products, update product details and check available stock.
+StockEase is an inventory management application developed using the MERN stack. It allows users to manage their products, track stock levels, and maintain their own inventory through a secure login system.
 
 ## Features
 
-- Add products
+- User registration and login
+- Secure password hashing and JWT authentication
+- Personal inventory for each user
+- Add new products
 - View product list
 - Edit product details
 - Delete products
 - Search products by name or category
-- View total products and stock quantity
-- Check products with low stock
+- Dashboard showing total products and stock quantity
+- Low-stock identification
+- Export inventory data as CSV
+- Input validation for price and quantity
 
 ## Technologies Used
 
@@ -18,8 +23,11 @@ StockEase is a simple inventory management application developed using the MERN 
 - Node.js
 - Express.js
 - MongoDB
+- Mongoose
 - CSS
 - Vite
+- JWT
+- bcryptjs
 
 ## Project Folders
 
@@ -53,11 +61,12 @@ cd server
 npm install
 ```
 
-Create a `.env` file inside the server folder and add your MongoDB connection string:
+Create a `.env` file inside the server folder and add:
 
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
 ```
 
 Start the backend:
@@ -82,18 +91,34 @@ Open the local URL provided by Vite.
 
 | Method | Route | Purpose |
 |---|---|---|
-| GET | `/api/products` | Display products |
+| POST | `/api/auth/register` | Register a new user |
+| POST | `/api/auth/login` | Login user |
+| GET | `/api/products` | Display personal products |
 | POST | `/api/products` | Add product |
 | PUT | `/api/products/:id` | Edit product |
 | DELETE | `/api/products/:id` | Delete product |
 
+Product routes require JWT authentication.
+
 ## Testing
 
-I tested adding, editing, deleting and searching products. I also checked the dashboard values, invalid price and quantity inputs, and whether product data remains after refreshing the page.
+The following functionalities were tested:
+
+- User registration and login
+- Invalid password and duplicate email validation
+- Adding, editing and deleting products
+- Searching products
+- Dashboard calculations
+- Invalid price and quantity validation
+- Data persistence after refreshing the page
+- Logout and login functionality
+- Personal inventory isolation between two accounts
+- CSV export
+- Frontend production build using `npm run build`
 
 ## Future Scope
 
-- Login system
-- Stock in and stock out
-- More search and filter options
-- Export product details
+- Stock in and stock out tracking
+- Advanced search and filtering
+- Inventory reports and analytics
+- Improved dashboard visualizations
