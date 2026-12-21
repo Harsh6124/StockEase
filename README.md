@@ -1,16 +1,41 @@
-# React + Vite
+# StockEase – Inventory Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A MERN stack inventory management application to manage products, monitor stock levels, and track inventory.
 
-Currently, two official plugins are available:
+## Features
+- Add new products
+- View all products
+- Edit product details
+- Delete products
+- Search products by name or category
+- Monitor total products and stock units
+- Identify low-stock products
+- MongoDB database integration
+- Input validation and error handling
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- MongoDB
+- Express.js
+- React.js
+- Node.js
+- CSS
+- Vite
 
-## React Compiler
+## Project Structure
+- client – React frontend
+- server – Express backend and MongoDB integration
+- screenshots – Application screenshots
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Screenshots
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
 
-## Expanding the ESLint configuration
+### Add Product
+![Add Product](screenshots/add%20product.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+Frontend:
+```bash
+cd client
+npm install
+npm run dev
