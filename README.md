@@ -35,7 +35,23 @@ StockEase is an inventory management application developed using the MERN stack.
 - `server` – Contains the backend code.
 - `screenshots` – Contains screenshots of the application.
 
+## Application Architecture
+
+StockEase follows a client-server architecture using the MERN stack.
+
+- **Frontend:** React.js handles the user interface and user interactions.
+- **Backend:** Node.js and Express.js handle API requests and application logic.
+- **Database:** MongoDB stores user accounts and product information.
+- **Authentication:** JWT protects product routes and identifies logged-in users.
+- **Password Security:** bcryptjs hashes passwords before storing them.
+
+The frontend communicates with the backend through REST APIs, and the backend interacts with MongoDB to manage inventory data.
+
 ## Application Screenshots
+
+### Login Page
+
+![Login Page](screenshots/login.png)
 
 ### Dashboard
 
@@ -44,9 +60,6 @@ StockEase is an inventory management application developed using the MERN stack.
 ### Add Product
 
 ![Add Product](screenshots/add%20product.png)
-
-### Login Page
-![Login Page](screenshots/login.png)
 
 ## How to Run the Project
 
@@ -102,6 +115,20 @@ Open the local URL provided by Vite.
 | DELETE | `/api/products/:id` | Delete product |
 
 Product routes require JWT authentication.
+
+## AI Development Experience
+
+Code0 VS Code Extension was used during development to assist with reviewing and understanding different parts of the application.
+
+The following activities were performed using Code0:
+
+1. **Backend Code Review:** Reviewed the product model and controller to identify possible validation and error-handling improvements.
+2. **API Review:** Reviewed backend routes and API structure to understand CRUD operations and identify possible improvements.
+3. **Frontend Code Review:** Reviewed React components, API integration, and possible improvements in validation and user experience.
+
+The suggestions were reviewed during development, and relevant application functionality was tested independently.
+
+More details about these activities are available in `CODE0_USAGE.md`.
 
 ## Testing
 
